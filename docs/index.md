@@ -99,9 +99,9 @@ Moved and renamed: organized/Demo Band - Harbour Lights.flac
 - [telegram-slskd-local-bot](https://github.com/GeiserX/telegram-slskd-local-bot): one song at a time from a Telegram chat, through the same slskd.
 - [audio-transcode-watcher](https://github.com/GeiserX/audio-transcode-watcher): watches a folder and transcodes new music into other formats, with lyrics.
 
-## Support this project
+## Useful tools & discounts
 
-See [Support this project](support.md) for hosting offers and ways to fund development.
+Want a server to run slskd on, or a seedbox to stream your new FLAC library? See [Tools & Discounts](tools.md).
 
 ## License
 
