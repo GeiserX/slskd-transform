@@ -7,7 +7,7 @@ Tools and discounts that pair well with slskd-transform — from a server to run
 | Tool | How it helps | Discount / code |
 |---|---|---|
 | [RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342) | A managed seedbox with Jellyfin/Plex streaming, to play the upgraded FLAC library from anywhere | — |
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Linux VPS to run slskd and slskd-transform with Docker (see [Getting started](getting-started.md)) | **Up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`) |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Linux VPS to run slskd and slskd-transform (see [Getting started](getting-started.md)) | **Up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`) |
 
 ## Companion projects
 

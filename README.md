@@ -61,7 +61,7 @@ The docs are at [geiserx.github.io/slskd-transform](https://geiserx.github.io/sl
 If you want slskd running on a server, or a place to stream the lossless library it builds, these fit well with slskd-transform:
 
 - **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox with Jellyfin/Plex streaming, to play the upgraded FLAC library from anywhere.
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run slskd and slskd-transform with Docker; up to 20% off your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run slskd and slskd-transform; up to 20% off your first 12+ month plan (code `ZETQINFOOMAB`).
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**, and on the docs site: [Tools & Discounts](https://geiserx.github.io/slskd-transform/tools/).
 
