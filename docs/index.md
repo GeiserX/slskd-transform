@@ -1,4 +1,6 @@
 ---
+title: "Upgrade lossy music to FLAC on Soulseek through slskd"
+description: "Command-line tool that scans your music library, searches Soulseek via slskd for duration-matched FLAC copies, queues downloads, and renames by tags."
 hide:
   - navigation
 ---

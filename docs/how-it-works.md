@@ -1,3 +1,8 @@
+---
+title: "How duration matching, threaded search, and renaming work"
+description: "See how search reads track lengths with mutagen, matches the first file per peer within tolerance, logs misses to CSV, and renames FLACs from tags."
+---
+
 # How it works
 
 ```

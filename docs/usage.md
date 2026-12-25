@@ -1,3 +1,8 @@
+---
+title: "CLI reference and examples for search and rename commands"
+description: "Run slskd-transform search and rename commands with global and subcommand flags for recursive scans, target format, duration tolerance, and threads."
+---
+
 # Usage
 
 `slskd-transform` has two commands: `search` finds a version of each file in your library in the target format (FLAC by default, `--format` to change it) and queues it in slskd, and `rename` files the finished downloads as `Artist - Title.flac` from their tags.

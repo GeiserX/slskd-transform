@@ -1,3 +1,8 @@
+---
+title: "Configure config.yml, SLSKD_ env variables, and CLI flags"
+description: "Reference for config.yml discovery, SLSKD_ environment variables, default values, and precedence across CLI flags, environment, and YAML files."
+---
+
 # Configuration
 
 slskd-transform loads configuration from multiple sources with this priority:
