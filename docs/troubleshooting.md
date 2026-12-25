@@ -1,3 +1,8 @@
+---
+title: "Fix CLI option order, API key errors, and unmatched tracks"
+description: "Resolve option-placement errors, missing API keys, empty scans without --recursive, slskd 401 or ConnectionError tracebacks, and slow library runs."
+---
+
 # Troubleshooting
 
 ## Error: No such option '--api-key'

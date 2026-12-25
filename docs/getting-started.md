@@ -1,3 +1,8 @@
+---
+title: "Install with pip and queue your first FLAC library upgrade"
+description: "Install slskd-transform from GitHub on Python 3.10+, set SLSKD_HOST and SLSKD_API_KEY, run search against your library, and rename downloaded FLACs."
+---
+
 # Getting started
 
 <p>

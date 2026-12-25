@@ -1,3 +1,8 @@
+---
+title: "VPS hosting, seedboxes, and discounts for slskd libraries"
+description: "Optional managed seedbox and Linux VPS options for running slskd and streaming your upgraded FLAC library, plus companion projects and support links."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with slskd-transform — from a server to run slskd on to a place to stream the lossless library it builds. You do not need any of them to use slskd-transform.

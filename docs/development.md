@@ -1,3 +1,8 @@
+---
+title: "Local dev setup, mocked pytest suite, releases, and docs"
+description: "Set up a Python virtualenv, run the mocked pytest suite with coverage, tag GitHub releases, and build and verify the strict Zensical documentation."
+---
+
 # Development
 
 ## Set up
